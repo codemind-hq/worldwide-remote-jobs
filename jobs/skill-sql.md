@@ -2,31 +2,22 @@
 
 [← All jobs](../README.md)
 
-Remote software jobs that ask for SQL, open to people in any country.
+Remote jobs open to people in any country that ask for SQL.
 
-7 jobs from the last 30 days, newest first. Updated 2026-12-08 15:25 UTC.
+9 jobs from the last 30 days, newest first. Updated 2026-12-10 13:25 UTC.
 
-| Job | Location | Salary | Posted | Links |
+| Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Technical Architect**<br>Snowflake<br>Snowflake, ETL, SQL, Python | Anywhere | — | 4d | [Details & Match](https://jobs.codemind.site/jobs/technical-architect-snowflake-6b12b8f9a4f326aad4f5930d?utm_source=github-worldwide-remote)<br>[Apply Directly](https://jobs.ashbyhq.com/snowflake/a8bca38c-2c6a-4d83-90a3-34d06124d04a) |
-| **Site Reliability Engineer (DevOps)**<br>Jibble Group<br>.NET, PostgreSQL, RabbitMQ, Redis | Anywhere | — | 5d | [Details & Match](https://jobs.codemind.site/jobs/site-reliability-engineer-devops-jibble-group-6b11183f69994ef38908924d?utm_source=github-worldwide-remote)<br>[Apply Directly](https://jibble-group.breezy.hr/p/fa40227cde5501-site-reliability-engineer-devops) |
-| **I-CPT-0001 PHP Developer (WordPress)**<br>20four7VA<br>PHP, Laravel, WordPress, HTML | Anywhere | — | 7d | [Details & Match](https://jobs.codemind.site/jobs/i-cpt-0001-php-developer-wordpress-20four7va-6b0de5279116455cddc4d6ac?utm_source=github-worldwide-remote)<br>[Apply Directly](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress) |
-| **Member of Technical Staff \| Customer Data**<br>Avra<br>Spark, Python, Go, SQL | Anywhere | — | 10d | [Details & Match](https://jobs.codemind.site/jobs/member-of-technical-staff-customer-data-avra-6b09f4aa0684d913eb70cefc?utm_source=github-worldwide-remote)<br>[Apply Directly](https://jobs.ashbyhq.com/avra/55e00c9f-408f-47e7-9cca-8c99e68030a8) |
-| **AI App Developer (ChatGPT, Claude &amp; Grok Connectors) – Elvoro Ltd**<br>Elvoro<br>TypeScript, React, Python, REST | Anywhere | — | 18d | [Details & Match](https://jobs.codemind.site/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd-elvoro-6b004491a6c01923e2df5a93?utm_source=github-worldwide-remote)<br>[Apply Directly](https://app.dover.com/apply/Elvoro/c6edd2e4-be18-49f3-9027-29f6167c401b) |
-| **Senior Back-End Developer**<br>Jibble Group<br>.NET, C#, PostgreSQL, RabbitMQ | Anywhere | — | 21d | [Details & Match](https://jobs.codemind.site/jobs/senior-back-end-developer-jibble-group-6afbfc3a1f1f6b21b5a51e68?utm_source=github-worldwide-remote)<br>[Apply Directly](https://jibble-group.breezy.hr/p/01cdf9b02a0d01-senior-back-end-developer) |
-| **AI Creative Engineer (Social Media)**<br>Elvoro<br>Python, REST, Git, GitHub | Anywhere | — | 21d | [Details & Match](https://jobs.codemind.site/jobs/ai-creative-engineer-social-media-elvoro-6afd9ada7a048bc71c0dbf65?utm_source=github-worldwide-remote)<br>[Apply Directly](https://app.dover.com/apply/Elvoro/af2d7761-12b5-4eae-9471-ef3958365dae) |
+| **Senior Forward Deployed Engineer**<br>Agency Fund | JavaScript, Python, SQL | — | 1d | [Apply Directly](https://jobs.ashbyhq.com/The%20Agency%20Fund/af94a024-de1c-4d4e-b564-3af3c3dcd2d1/application)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-forward-deployed-engineer-agency-fund-6b1922480135b1e9b88cf0e3?utm_source=github-worldwide-remote) |
+| **Forward Deployed Engineer Lead**<br>Agency Fund<br>Hours: overlap with India or East Africa hours | JavaScript, Python, SQL, LLM | — | 1d | [Apply Directly](https://jobs.ashbyhq.com/The%20Agency%20Fund/278d859d-7b09-4d11-8fae-6fef45ab2b01/application)<br>[Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-lead-agency-fund-6b1922480135b1e9b88cf0da?utm_source=github-worldwide-remote) |
+| **Forward Deployed Engineer**<br>Rwazi | Python, SQL, Authentication, Data Pipelines | — | 2d | [Apply Directly](https://jobs.ashbyhq.com/rwazi/222f784d-85a6-42ef-b3cc-da9d4b7ff991/application)<br>[Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-rwazi-inc-6b17fe3d01da7354e175b674?utm_source=github-worldwide-remote) |
+| **GTM Engineering Lead**<br>Rwazi | JavaScript, Python, SQL, CRM | — | 2d | [Apply Directly](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee/application)<br>[Details & Match](https://jobs.codemind.site/jobs/gtm-engineering-lead-rwazi-6b17fe0f01da7354e175b1f0?utm_source=github-worldwide-remote) |
+| **Site Reliability Engineer (DevOps)**<br>Jibble Group | SQL, AWS, CDK, CloudFormation | — | 7d | [Apply Directly](https://jibble-group.breezy.hr/p/fa40227cde5501-site-reliability-engineer-devops)<br>[Details & Match](https://jobs.codemind.site/jobs/site-reliability-engineer-devops-jibble-group-6b11183f69994ef38908924d?utm_source=github-worldwide-remote) |
+| **I-CPT-0001 PHP Developer (WordPress)**<br>20four7VA | PHP, SQL, Laravel, MySQL | — | 9d | [Apply Directly](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress)<br>[Details & Match](https://jobs.codemind.site/jobs/i-cpt-0001-php-developer-wordpress-20four7va-6b0de5279116455cddc4d6ac?utm_source=github-worldwide-remote) |
+| **AI App Developer (ChatGPT, Claude &amp; Grok Connectors) – Elvoro Ltd**<br>Elvoro | Python, SQL, TypeScript, ChatGPT | — | 20d | [Apply Directly](https://app.dover.com/apply/Elvoro/c6edd2e4-be18-49f3-9027-29f6167c401b)<br>[Details & Match](https://jobs.codemind.site/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd-elvoro-6b004491a6c01923e2df5a93?utm_source=github-worldwide-remote) |
+| **Senior Back-End Developer**<br>Jibble Group<br>Hours: UTC - UTC+8 time zones | C#, SQL, TypeScript, Atlassian | — | 23d | [Apply Directly](https://jibble-group.breezy.hr/p/01cdf9b02a0d01-senior-back-end-developer)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-back-end-developer-jibble-group-6afbfc3a1f1f6b21b5a51e68?utm_source=github-worldwide-remote) |
+| **AI Creative Engineer (Social Media)**<br>Elvoro | JavaScript, Python, SQL, Anthropic | — | 23d | [Apply Directly](https://app.dover.com/apply/Elvoro/af2d7761-12b5-4eae-9471-ef3958365dae)<br>[Details & Match](https://jobs.codemind.site/jobs/ai-creative-engineer-social-media-elvoro-6afd9ada7a048bc71c0dbf65?utm_source=github-worldwide-remote) |
 
-**[Browse All 253 Worldwide Remote Jobs →](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-worldwide-remote)** · **[Check Your Resume for Free →](https://jobs.codemind.site/ats-checker?utm_source=github-worldwide-remote)**
+**[Browse all worldwide remote jobs on CodeMind →](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-worldwide-remote)**
 
----
-
-## Data methodology
-
-- **Source:** software engineering jobs posted in the last 30 days, read from employers' own career sites and applicant tracking systems. Some were found through job boards: those are listed only when the employer's own posting on its applicant tracking system is known, and every link goes to the employer, never to the board.
-- **Checks:** a real employer, a software role, and remote with a first-hand source saying it hires worldwide and no residence or security clearance asked for. A job open to some countries or regions only is left out (those are in [Remote Software Engineering Jobs](https://github.com/codemind-hq/remote-software-jobs)). Internships and new-grad roles are not included.
-- **Salary:** shown as the posting states it (a yearly range, an hourly or monthly rate). The statistics use yearly US-dollar ranges only, at the middle of each range.
-- **Updates:** rebuilt twice a day. A job that closes, or is older than 30 days, leaves at the next update.
-
-*Apply Directly* opens the employer's own posting. *Details & Match* opens the job on [CodeMind Jobs](https://jobs.codemind.site/?utm_source=github-worldwide-remote), which shows how well your resume matches it.
-
-[← All jobs](../README.md) · [Report a job](https://github.com/codemind-hq/worldwide-remote-jobs/issues/new?template=report-a-job.md)
+[← All jobs](../README.md) · [How jobs are chosen](../README.md#data-methodology) · [Report a job](https://github.com/codemind-hq/worldwide-remote-jobs/issues/new?template=report-a-job.md)
