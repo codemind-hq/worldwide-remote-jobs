@@ -2,16 +2,15 @@
 
 [← All jobs](../README.md)
 
-Remote jobs open to people in any country that ask for C.
+Remote jobs that ask for C and are open to candidates in any country, on the employer's own word.
 
-4 jobs from the last 30 days, newest first. Updated 2026-12-10 13:25 UTC.
+3 jobs from the last 30 days, newest first. Updated 2026-12-11 00:00 UTC. Hard-to-find jobs are on their own page.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Software Engineer (Networking and DDoS Protection)**<br>Gcore | C, Python, Rust, GitHub | — | 2d | [Apply Directly](https://jobs.smartrecruiters.com/Gcore/744000165744329-software-engineer-networking-and-ddos-protection-)<br>[Details & Match](https://jobs.codemind.site/jobs/software-engineer-networking-and-ddos-protection-gcore-6b17fd4d01da7354e175a6d7?utm_source=github-worldwide-remote) |
-| **Storage Platform Engineer**<br>Supabase | C, C++, Go, Rust | — | 21d | [Apply Directly](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application)<br>[Details & Match](https://jobs.codemind.site/jobs/storage-platform-engineer-supabase-6aff31c2aa4e7eef54437d0f?utm_source=github-worldwide-remote) |
-| **Software Engineer, Cloud - Sustaining Engineering**<br>Canonical | C, C++, Go, Python | — | 21d | [Apply Directly](https://job-boards.greenhouse.io/canonical/jobs/3062022)<br>[Details & Match](https://jobs.codemind.site/jobs/software-engineer-cloud-sustaining-engineering-canonical-6afefae1ce37a5656a95780c?utm_source=github-worldwide-remote) |
-| **Security Software Engineer**<br>Canonical | C, C++, Go, Java | — | 21d | [Apply Directly](https://job-boards.greenhouse.io/canonical/jobs/5146620)<br>[Details & Match](https://jobs.codemind.site/jobs/security-software-engineer-canonical-6afefae1ce37a5656a957800?utm_source=github-worldwide-remote) |
+| **Storage Platform Engineer**<br>Supabase<br>[Employer location](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e): “Remote, Global” | C, C++, Go, Rust | — | 21d | [Apply Directly](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application)<br>[Details & Match](https://jobs.codemind.site/jobs/storage-platform-engineer-supabase-6aff31c2aa4e7eef54437d0f?utm_source=github-worldwide-remote) |
+| **Software Engineer, Cloud - Sustaining Engineering**<br>Canonical<br>[Posting](https://job-boards.greenhouse.io/canonical/jobs/3062022): “Location: This is a globally remote role.” | C, C++, Go, Python | — | 22d | [Apply Directly](https://job-boards.greenhouse.io/canonical/jobs/3062022)<br>[Details & Match](https://jobs.codemind.site/jobs/software-engineer-cloud-sustaining-engineering-canonical-6afefae1ce37a5656a95780c?utm_source=github-worldwide-remote) |
+| **Security Software Engineer**<br>Canonical<br>[Posting](https://job-boards.greenhouse.io/canonical/jobs/5146620): “Location: Worldwide, this is a globally remote role What you'll do Security…” | C, C++, Go, Java | — | 22d | [Apply Directly](https://job-boards.greenhouse.io/canonical/jobs/5146620)<br>[Details & Match](https://jobs.codemind.site/jobs/security-software-engineer-canonical-6afefae1ce37a5656a957800?utm_source=github-worldwide-remote) |
 
 **[Browse all worldwide remote jobs on CodeMind →](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-worldwide-remote)**
 
