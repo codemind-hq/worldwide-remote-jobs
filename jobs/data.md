@@ -4,7 +4,7 @@
 
 Remote Data Engineering jobs open to candidates in any country, on the employer's own word.
 
-1 jobs from the last 30 days, newest first. Updated 2026-12-11 12:00 UTC. Hard-to-find jobs are on their own page.
+1 jobs from the last 30 days, newest first. Updated 2026-12-12 00:00 UTC. Hard-to-find jobs are on their own page.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
