@@ -4,7 +4,7 @@
 
 Remote Full Stack jobs open to candidates in any country, on the employer's own word.
 
-5 jobs from the last 30 days, newest first. Updated 2026-12-18 00:00 UTC. Hard-to-find jobs are on their own page.
+5 jobs from the last 30 days, newest first. Updated 2026-12-18 12:00 UTC. Hard-to-find jobs are on their own page.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
