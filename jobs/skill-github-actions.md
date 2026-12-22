@@ -4,11 +4,11 @@
 
 Remote jobs that ask for GitHub Actions and are open to candidates in any country, on the employer's own word.
 
-3 jobs from the last 30 days, newest first. Updated 2026-12-21 12:00 UTC. Hard-to-find jobs are on their own page.
+3 jobs from the last 30 days, newest first. Updated 2026-12-22 00:00 UTC. Hard-to-find jobs are on their own page.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Senior SecOps Engineer**<br>Lido Finance<br>[Employer location](https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912): “Worldwide” | Bash, Go, JavaScript, Python | — | 19d | [Apply Directly](https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912/application)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-secops-engineer-lido-finance-6b15ecb58fca2b4b18c81295?utm_source=github-worldwide-remote) |
+| **Senior SecOps Engineer**<br>Lido Finance<br>[Employer location](https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912): “Worldwide” | Bash, Go, JavaScript, Python | — | 20d | [Apply Directly](https://jobs.ashbyhq.com/Lido.fi/1d0e6286-bc5f-487e-b1ca-a09597f50912/application)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-secops-engineer-lido-finance-6b15ecb58fca2b4b18c81295?utm_source=github-worldwide-remote) |
 | **Engineering Productivity Engineer**<br>Supabase<br>[Employer location](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5): “Remote, Global” | Bash, Go, Python, Rust | — | 26d | [Apply Directly](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/application)<br>[Details & Match](https://jobs.codemind.site/jobs/engineering-productivity-engineer-supabase-6b078a38f54f48e58dd8a6d6?utm_source=github-worldwide-remote) |
 | **Senior Devops Engineer (100% Remote, Worldwide)**<br>Tether.io | Fintech, GCP, GitHub, GitHub Actions | — | 27d | [Apply Directly](https://tether.recruitee.com/o/senior-devops-engineer-remote-worldwide/c/new)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-devops-engineer-100-remote-worldwide-tether-io-6b058c3717acd208ed78bbfb?utm_source=github-worldwide-remote) |
 
