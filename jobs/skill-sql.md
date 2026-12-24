@@ -4,14 +4,14 @@
 
 Remote jobs that ask for SQL and are open to candidates in any country, on the employer's own word.
 
-4 jobs from the last 30 days, newest first. Updated 2026-12-23 12:00 UTC. Hard-to-find jobs are on their own page.
+4 jobs from the last 30 days, newest first. Updated 2026-12-24 00:00 UTC. Hard-to-find jobs are on their own page.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
 | **Senior Forward Deployed Engineer**<br>Agency Fund<br>[Employer location](https://jobs.ashbyhq.com/The%20Agency%20Fund/af94a024-de1c-4d4e-b564-3af3c3dcd2d1): “Global” | JavaScript, Python, SQL | — | 14d | [Apply Directly](https://jobs.ashbyhq.com/The%20Agency%20Fund/af94a024-de1c-4d4e-b564-3af3c3dcd2d1/application)<br>[Details & Match](https://jobs.codemind.site/jobs/senior-forward-deployed-engineer-agency-fund-6b1922480135b1e9b88cf0e3?utm_source=github-worldwide-remote) |
 | **Forward Deployed Engineer**<br>Rwazi<br>[Employer location](https://jobs.ashbyhq.com/rwazi/222f784d-85a6-42ef-b3cc-da9d4b7ff991): “Global (Remote)” | Python, SQL, Authentication, Data Pipelines | — | 15d | [Apply Directly](https://jobs.ashbyhq.com/rwazi/222f784d-85a6-42ef-b3cc-da9d4b7ff991/application)<br>[Details & Match](https://jobs.codemind.site/jobs/forward-deployed-engineer-rwazi-inc-6b17fe3d01da7354e175b674?utm_source=github-worldwide-remote) |
-| **GTM Engineering Lead**<br>Rwazi<br>[Employer location](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee): “Global (Remote)” | JavaScript, Python, SQL, CRM | — | 15d | [Apply Directly](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee/application)<br>[Details & Match](https://jobs.codemind.site/jobs/gtm-engineering-lead-rwazi-6b17fe0f01da7354e175b1f0?utm_source=github-worldwide-remote) |
-| **I-CPT-0001 PHP Developer (WordPress)**<br>20four7VA<br>[Employer location](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress): “Worldwide” | PHP, SQL, Laravel, MySQL | — | 22d | [Apply Directly](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress)<br>[Details & Match](https://jobs.codemind.site/jobs/i-cpt-0001-php-developer-wordpress-20four7va-6b0de5279116455cddc4d6ac?utm_source=github-worldwide-remote) |
+| **GTM Engineering Lead**<br>Rwazi<br>[Employer location](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee): “Global (Remote)” | JavaScript, Python, SQL, CRM | — | 16d | [Apply Directly](https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee/application)<br>[Details & Match](https://jobs.codemind.site/jobs/gtm-engineering-lead-rwazi-6b17fe0f01da7354e175b1f0?utm_source=github-worldwide-remote) |
+| **I-CPT-0001 PHP Developer (WordPress)**<br>20four7VA<br>[Employer location](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress): “Worldwide” | PHP, SQL, Laravel, MySQL | — | 23d | [Apply Directly](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress)<br>[Details & Match](https://jobs.codemind.site/jobs/i-cpt-0001-php-developer-wordpress-20four7va-6b0de5279116455cddc4d6ac?utm_source=github-worldwide-remote) |
 
 **[Browse all worldwide remote jobs on CodeMind →](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-worldwide-remote)**
 

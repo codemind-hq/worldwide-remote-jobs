@@ -4,7 +4,7 @@
 
 Postings from smaller employers' own career sites that CodeMind did not find on the big job boards, open worldwide by the same checks as the rest of the list. The employer's name and the link to apply are shown on CodeMind to anyone with [a free account](https://jobs.codemind.site/register?utm_source=github-worldwide-remote).
 
-1 jobs from the last 30 days, newest first. Updated 2026-12-23 12:00 UTC.
+1 jobs from the last 30 days, newest first. Updated 2026-12-24 00:00 UTC.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
