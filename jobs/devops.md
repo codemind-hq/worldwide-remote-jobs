@@ -4,12 +4,11 @@
 
 Remote DevOps / SRE jobs open to candidates in any country, on the employer's own word.
 
-2 jobs from the last 30 days, newest first. Updated 2026-12-25 00:00 UTC. Hard-to-find jobs are on their own page.
+1 jobs from the last 30 days, newest first. Updated 2026-12-25 12:00 UTC.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
-| **Member of Technical Team, Infrastructure**<br>Rime<br>[Employer location](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c): “Global” | DeepSpeed, Distributed Training, Envoy, FinOps | — | 15d | [Apply Directly](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c/application)<br>[Details & Match](https://jobs.codemind.site/jobs/member-of-technical-team-infrastructure-rime-6b194da594838e526da6e6c3?utm_source=github-worldwide-remote) |
-| **Engineering Productivity Engineer**<br>Supabase<br>[Employer location](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5): “Remote, Global” | Bash, Go, Python, Rust | — | 29d | [Apply Directly](https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5/application)<br>[Details & Match](https://jobs.codemind.site/jobs/engineering-productivity-engineer-supabase-6b078a38f54f48e58dd8a6d6?utm_source=github-worldwide-remote) |
+| **Member of Technical Team, Infrastructure**<br>Rime<br>[Employer location](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c): “Global” | DeepSpeed, Distributed Training, Envoy, FinOps | — | 16d | [Apply Directly](https://jobs.ashbyhq.com/rime/5f4fbb85-0a57-4620-9643-938a3432aa5c/application)<br>[Details & Match](https://jobs.codemind.site/jobs/member-of-technical-team-infrastructure-rime-6b194da594838e526da6e6c3?utm_source=github-worldwide-remote) |
 
 **[Browse all worldwide remote jobs on CodeMind →](https://jobs.codemind.site/?workplace=remote&country=Worldwide&utm_source=github-worldwide-remote)**
 
