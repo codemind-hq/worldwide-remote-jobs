@@ -4,7 +4,7 @@
 
 Remote Mobile jobs open to candidates in any country, on the employer's own word.
 
-2 jobs from the last 30 days, newest first. Updated 2026-12-31 12:00 UTC.
+2 jobs from the last 30 days, newest first. Updated 2027-01-01 00:00 UTC.
 
 | Job | Skills | Salary | Posted | Links |
 |:--|:--|:--|:--:|:--|
